@@ -1,0 +1,7 @@
+{
+  "name": "Signly AI",
+  "description": "A professional document signature application featuring AI-powered document analysis, signature capture, and secure document signing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
